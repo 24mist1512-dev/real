@@ -77,24 +77,24 @@ scroll-스크롤바가 추가, 모든 콘텐츠 보려면 스크롤<br>
 auto-필요할때만 스크롤바 추가<br>
 float속성은 요소가 컨테이너 내에서 어떻게 떠 있어야 하는지를 지정<br>
 
-*Flexbox는 CSS Flexible Box Layout 모듈의 줄임말
-display로 설정된 부모(컨테이너) 요소flexinline-flex
-display:flex 반드시 또는 로부터 설정
-justify-content : 플렉스 항목을 가로 따라 정렬
-flex-direction : 플렉스 아이템의 표시방향 설정
-flex-wrap : 플렉스 항목이 줄바꿈될지 여부를 지정합니다.
-justify-content : 플렉스 아이템이 가로에서 공간을 제대로 사용하지 않으면 해당 아이템 정렬
-align-items : 세로방향으로 공간 제대로 사용하지 않으면 해당 아이템 정렬
-align-content : 여유 공간이 있고 줄바꿈될 때 라인 정렬
+*Flexbox는 CSS Flexible Box Layout 모듈의 줄임말<br>
+display로 설정된 부모(컨테이너) 요소flexinline-flex<br>
+display:flex 반드시 또는 로부터 설정<br>
+justify-content : 플렉스 항목을 가로 따라 정렬<br>
+flex-direction : 플렉스 아이템의 표시방향 설정<br>
+flex-wrap : 플렉스 항목이 줄바꿈될지 여부를 지정합니다.<br>
+justify-content : 플렉스 아이템이 가로에서 공간을 제대로 사용하지 않으면 해당 아이템 정렬<br>
+align-items : 세로방향으로 공간 제대로 사용하지 않으면 해당 아이템 정렬<br>
+align-content : 여유 공간이 있고 줄바꿈될 때 라인 정렬<br>
 
-*Grid는 행과 열을 모두 사용하는 2차원 레이아웃에 사용
-그리드 컨테이너는 열과 행으로 배열된 하나 이상의 그리드 항목
-display:grid 그리드 컨테이너가 됨
-grid-template-columns : 그리드의 열 개수와 너비를 정의함
-grid-template-row : 그리드 행 개수와 높이 정의
-grid-template-areas : 명명된 그리드 항목을 사용해 열과 행을 표시
-gap : 그리드 컨테이너에서 행과 열 사이의 공간을 간격 (또는 여백)이라고 함
-justify-content : 가로에서 사용 가능한 공간을 모두 사용 하지 않을 경우 그리드 콘텐츠를 정렬
-align-content : 세로에서 사용 가능한 공간을 모두 사용 하지 않을 경우 그리드 콘텐츠를 정렬
+*Grid는 행과 열을 모두 사용하는 2차원 레이아웃에 사용<br>
+그리드 컨테이너는 열과 행으로 배열된 하나 이상의 그리드 항목<br>
+display:grid 그리드 컨테이너가 됨<br>
+grid-template-columns : 그리드의 열 개수와 너비를 정의함<br>
+grid-template-row : 그리드 행 개수와 높이 정의<br>
+grid-template-areas : 명명된 그리드 항목을 사용해 열과 행을 표시<br>
+gap : 그리드 컨테이너에서 행과 열 사이의 공간을 간격 (또는 여백)이라고 함<br>
+justify-content : 가로에서 사용 가능한 공간을 모두 사용 하지 않을 경우 그리드 콘텐츠를 정렬<br>
+align-content : 세로에서 사용 가능한 공간을 모두 사용 하지 않을 경우 그리드 콘텐츠를 정렬<br>
 
-@media 미디어 쿼리를 사용하면 웹 페이지를 표시하는 장치 또는 환경의 특성에 따라 스타일을 적용
+@media 미디어 쿼리를 사용하면 웹 페이지를 표시하는 장치 또는 환경의 특성에 따라 스타일을 적용<br>
